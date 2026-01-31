@@ -1,0 +1,6 @@
+
+{
+  "name": "Sentira: Emotion Detection Hub",
+  "description": "A comprehensive NLP project for detecting emotions in text, featuring real-time preprocessing, classification into six primary emotional states, and detailed data visualization.",
+  "requestFramePermissions": []
+}
